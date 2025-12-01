@@ -1,0 +1,54 @@
+body {
+    font-family:'Times New Roman', Times, serif;
+    background: radial-gradient(circle, black, brown);
+    padding: 5px;
+}
+dt {
+    font-family: 'Times New Roman', Times, serif;
+    color: white;
+    letter-spacing: 10px;
+    font-weight: bold;
+    font-size: 50px;
+}
+dd {
+    font-family: 'Times New Roman', Times, serif;
+    color: white;
+    font-weight: lighter;
+    font-size: 25px;
+}
+ul{
+    list-style-type: none;
+    padding: 10;
+    margin: 10;
+}
+li {
+    margin: 10px;
+}
+a {
+    display: inline-block;
+    padding: 10px;
+    background: radial-gradient(white, yellow);
+    color: black;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 20px;
+}
+.container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.logo {
+    width: 100px;
+    height: auto;
+}
+dl {
+    margin: 0;
+}
+dt {
+    font-weight: bold;
+}
+dd {
+    margin: 0 0 10px 20px;
+}

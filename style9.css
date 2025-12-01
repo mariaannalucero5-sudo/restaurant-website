@@ -1,0 +1,44 @@
+body {
+    font-family:'Times New Roman', Times, serif;
+    background: radial-gradient(circle, black, brown);
+    padding: 5px;
+}
+h1 {
+    font-family: 'Times New Roman', Times, serif;
+    color: yellow;
+    letter-spacing: 10px;
+    font-weight: bold;
+    font-size: 50px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+th {
+    border: 5px solid black;
+    padding: 20px;
+    font-size: 25px;
+    color: yellow;
+}
+td {
+    border: 5px solid black;
+    padding: 20px;
+    font-size: 25px;
+    color: white;
+}
+th {
+    background-color: black;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.container img {
+    width: 500px;
+    border-radius: 10px;
+    margin-top: 10px;
+}
